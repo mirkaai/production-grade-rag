@@ -1,0 +1,162 @@
+[
+  {
+    "doc_id": "retrieval_augmented_generation",
+    "title": "Retrieval-augmented generation",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388271822",
+    "revision_timestamp": "2026-11-27T10:37:38Z",
+    "license": "CC BY-SA 4.0",
+    "words": 1837
+  },
+  {
+    "doc_id": "large_language_model",
+    "title": "Large language model",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388790660",
+    "revision_timestamp": "2026-11-30T03:09:16Z",
+    "license": "CC BY-SA 4.0",
+    "words": 8289
+  },
+  {
+    "doc_id": "transformer_deep_learning",
+    "title": "Transformer (deep learning)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389250401",
+    "revision_timestamp": "2026-12-02T17:10:44Z",
+    "license": "CC BY-SA 4.0",
+    "words": 6682
+  },
+  {
+    "doc_id": "attention_machine_learning",
+    "title": "Attention (machine learning)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389383701",
+    "revision_timestamp": "2026-12-03T10:13:38Z",
+    "license": "CC BY-SA 4.0",
+    "words": 2422
+  },
+  {
+    "doc_id": "bert_language_model",
+    "title": "BERT (language model)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388591619",
+    "revision_timestamp": "2026-11-28T23:17:54Z",
+    "license": "CC BY-SA 4.0",
+    "words": 2518
+  },
+  {
+    "doc_id": "generative_pre_trained_transformer",
+    "title": "Generative pre-trained transformer",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388896214",
+    "revision_timestamp": "2026-11-30T19:36:44Z",
+    "license": "CC BY-SA 4.0",
+    "words": 1846
+  },
+  {
+    "doc_id": "hallucination_artificial_intelligence",
+    "title": "Hallucination (artificial intelligence)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387164995",
+    "revision_timestamp": "2026-11-22T21:32:16Z",
+    "license": "CC BY-SA 4.0",
+    "words": 5210
+  },
+  {
+    "doc_id": "prompt_engineering",
+    "title": "Prompt engineering",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388811842",
+    "revision_timestamp": "2026-11-30T05:57:49Z",
+    "license": "CC BY-SA 4.0",
+    "words": 2867
+  },
+  {
+    "doc_id": "fine_tuning_deep_learning",
+    "title": "Fine-tuning (deep learning)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384627410",
+    "revision_timestamp": "2026-11-09T05:49:58Z",
+    "license": "CC BY-SA 4.0",
+    "words": 749
+  },
+  {
+    "doc_id": "reinforcement_learning_from_human_feedback",
+    "title": "Reinforcement learning from human feedback",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388905432",
+    "revision_timestamp": "2026-11-30T20:42:52Z",
+    "license": "CC BY-SA 4.0",
+    "words": 4229
+  },
+  {
+    "doc_id": "okapi_bm25",
+    "title": "Okapi BM25",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383710681",
+    "revision_timestamp": "2026-11-04T08:48:03Z",
+    "license": "CC BY-SA 4.0",
+    "words": 643
+  },
+  {
+    "doc_id": "tf_idf",
+    "title": "Tf\u2013idf",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381781093",
+    "revision_timestamp": "2026-10-24T19:45:32Z",
+    "license": "CC BY-SA 4.0",
+    "words": 1666
+  },
+  {
+    "doc_id": "information_retrieval",
+    "title": "Information retrieval",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387555692",
+    "revision_timestamp": "2026-11-24T14:25:33Z",
+    "license": "CC BY-SA 4.0",
+    "words": 3368
+  },
+  {
+    "doc_id": "word_embedding",
+    "title": "Word embedding",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386022463",
+    "revision_timestamp": "2026-11-16T12:32:12Z",
+    "license": "CC BY-SA 4.0",
+    "words": 1486
+  },
+  {
+    "doc_id": "vector_database",
+    "title": "Vector database",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389043687",
+    "revision_timestamp": "2026-12-01T13:27:05Z",
+    "license": "CC BY-SA 4.0",
+    "words": 469
+  },
+  {
+    "doc_id": "recurrent_neural_network",
+    "title": "Recurrent neural network",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383645247",
+    "revision_timestamp": "2026-11-03T22:34:57Z",
+    "license": "CC BY-SA 4.0",
+    "words": 4995
+  },
+  {
+    "doc_id": "convolutional_neural_network",
+    "title": "Convolutional neural network",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385764536",
+    "revision_timestamp": "2026-11-15T03:04:20Z",
+    "license": "CC BY-SA 4.0",
+    "words": 9166
+  },
+  {
+    "doc_id": "random_forest",
+    "title": "Random forest",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373673788",
+    "revision_timestamp": "2026-09-07T06:29:12Z",
+    "license": "CC BY-SA 4.0",
+    "words": 3382
+  },
+  {
+    "doc_id": "gradient_descent",
+    "title": "Gradient descent",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388836834",
+    "revision_timestamp": "2026-11-30T10:33:34Z",
+    "license": "CC BY-SA 4.0",
+    "words": 2893
+  },
+  {
+    "doc_id": "overfitting",
+    "title": "Overfitting",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374396766",
+    "revision_timestamp": "2026-09-11T20:32:43Z",
+    "license": "CC BY-SA 4.0",
+    "words": 2388
+  }
+]

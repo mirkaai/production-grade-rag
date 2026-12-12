@@ -1,0 +1,16 @@
+# Quality gates. `python -m eval.evaluate --check` exits with an error (and the
+# CI build fails) if any metric falls below its minimum. Each gate sits a little
+# below the current score, so it catches regressions without failing on noise.
+# Current scores (prompt v2.1, 2026-12-12) are in the comments.
+
+retrieval:            # mode: hybrid_rerank
+  hit_rate_at_5: 0.95   # current 1.00
+  mrr_at_5: 0.90        # current 0.97
+
+generation:
+  faithfulness: 0.75          # current 0.80 - raw LLM sentences entailed by their cited passages
+  ragas_faithfulness: 0.85    # current 0.92 (0.89 on the 20-question CI subset) - Ragas, phi4-mini judge
+  ragas_judged: 0.90          # current 1.00 - answers the judge returned a usable score for
+  citation_validity: 0.95     # current 1.00 - citations that point to a real passage
+  answerable_answered: 0.85   # current 0.90 - answerable questions that were not refused
+  unanswerable_refused: 0.90  # current 1.00 - unanswerable questions that were refused

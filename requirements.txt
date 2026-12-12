@@ -1,0 +1,17 @@
+# Pinned so evaluation scores are reproducible between runs and in CI.
+langchain-core==1.6.7
+langchain-text-splitters==1.1.3
+langchain-chroma==1.1.0
+langchain-huggingface==1.2.2
+langchain-ollama==1.1.0
+chromadb==1.5.9
+sentence-transformers==3.0.1
+transformers==4.44.2
+torch==2.2.2
+numpy==1.26.4
+rank-bm25==0.2.2
+ragas==0.4.4
+instructor==1.18.0
+openai==3.67.0
+pyyaml==6.0.3
+pytest==9.2.0
