@@ -121,6 +121,8 @@ That is why the NLI score drives the runtime filter, and Ragas is reported and g
 
 Each gate sits slightly below the current score, so a prompt or config change that makes the system worse fails the build. Evaluation reports are uploaded as build artifacts.
 
+CI runs the models on CPU, and there the same code does not always give the same answers. The first two CI runs of one commit scored 78.4% and 74.5% faithfulness: a single answer was worded differently and failed verification. With 17 judged answers in the subset, one answer moves a score by 4-6 points, so the generation gates leave room for one answer of variation. A main branch protection rule requires both checks to pass before a pull request can be merged. The generation job takes 45-60 minutes.
+
 ## Run it
 
 Requires Python 3.10 and [Ollama](https://ollama.com).
